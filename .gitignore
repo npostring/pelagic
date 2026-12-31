@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build-native/
+native/generated/
+release/
+installer/output/
+
+# Reference / local temp files
+/build-installer.bat
+*.log
+.DS_Store
+Thumbs.db

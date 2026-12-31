@@ -1,0 +1,26 @@
+Pelagic — Third-Party Software & Data Licenses
+==============================================
+
+Pelagic incorporates the following open-source libraries and open datasets:
+
+1. Lensfun Lens Calibration Database
+   - License: CC-BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+   - Source: https://lensfun.github.io/
+   - Note: Converted lens calibration parameters in src/core/lensfunData.json remain licensed under CC-BY-SA 3.0.
+
+2. LibRaw (RAW Image Decoder)
+   - License: Used under CDDL-1.0 (dual-licensed under CDDL-1.0 / LGPL-2.1)
+   - Source: https://www.libraw.org/
+
+3. Map Tiles & Reverse Geocoding
+   - OpenStreetMap & Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)
+   - Geospatial Information Authority of Japan (国土地理院 地理院タイル): CC-BY 4.0 (https://maps.gsi.go.jp/development/ichiran.html)
+
+4. AI Search Models & Runtime
+   - SigLIP 2 (google/siglip2-so400m-patch14-384 / onnx-community): Apache-2.0
+   - @huggingface/transformers & ONNX Runtime Web: Apache-2.0 / MIT
+
+5. Native & Frontend Open-Source Libraries
+   - React, Vite, Tailwind CSS, Lucide Icons, miniz, nlohmann/json: MIT License
+   - SQLite3: Public Domain
+   - Microsoft Edge WebView2 Loader: Microsoft WebView2 SDK Redistributable License
